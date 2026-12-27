@@ -1,0 +1,59 @@
+@tailwind base;
+@tailwind components;
+@tailwind utilities;
+
+@layer base {
+  html,
+  body {
+    font-family: 'Inter', system-ui, -apple-system, 'Segoe UI', Roboto, sans-serif;
+    background-color: #f6f7f5;
+    color: #121614;
+  }
+}
+
+@layer components {
+  .cs-card {
+    @apply bg-white rounded-2xl border border-[#E5E9E3] shadow-card;
+  }
+
+  .cs-label {
+    @apply text-xs font-medium text-[#5D6660] mb-1.5 block;
+  }
+
+  .cs-select,
+  .cs-input {
+    @apply w-full rounded-xl border border-[#D8DDD7] bg-white px-3.5 py-2.5 text-sm font-medium text-[#121614]
+      transition-colors focus:border-[#121614] focus:outline-none focus:ring-2 focus:ring-[#D4FF4E]/70
+      disabled:bg-[#F3F5F2] disabled:text-[#6E7771] disabled:cursor-not-allowed;
+  }
+
+  .cs-btn-primary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl bg-[#D4FF4E] px-5 py-3 text-sm font-semibold text-[#121614]
+      transition-all hover:bg-[#C5F538] active:scale-[0.99] disabled:opacity-50 disabled:cursor-not-allowed shadow-cta;
+  }
+
+  .cs-btn-secondary {
+    @apply inline-flex items-center justify-center gap-2 rounded-xl border border-[#D8DDD7] bg-white px-4 py-2.5 text-sm font-semibold text-[#121614]
+      transition-colors hover:bg-[#F4F6F3] disabled:opacity-50 disabled:cursor-not-allowed;
+  }
+
+  .cs-pill {
+    @apply inline-flex items-center gap-1.5 rounded-full px-2.5 py-1 text-xs font-medium;
+  }
+}
+
+/* Smooth custom scrollbar for side panels */
+::-webkit-scrollbar {
+  width: 8px;
+  height: 8px;
+}
+::-webkit-scrollbar-track {
+  background: transparent;
+}
+::-webkit-scrollbar-thumb {
+  background: #d2d8d0;
+  border-radius: 9999px;
+}
+::-webkit-scrollbar-thumb:hover {
+  background: #b5bdb3;
+}
